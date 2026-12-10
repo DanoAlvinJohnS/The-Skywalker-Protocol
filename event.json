@@ -1,0 +1,102 @@
+{
+  "title": "The Skywalker Protocol",
+  "subtitle": "Computer Engineering Departmental Update & Academic Feedback",
+  "department": "Computer Engineering Department",
+  "prelude": "Not long ago, in a department not so far away....",
+  "crawl": {
+    "episode": "Departmental Update",
+    "heading": "THE SKYWALKER PROTOCOL",
+    "paragraphs": [
+      "It is a time of rapid upgrades. Across the Computer Engineering Department, students and faculty have spent a long semester compiling projects, debugging laboratories and surviving examinations at hyperspeed.",
+      "Now every cadet is summoned to the assembly deck. The department's leaders will report on the state of the fleet: new courses, new laboratories and new missions for the year ahead.",
+      "But this transmission runs both ways. Under THE SKYWALKER PROTOCOL, every student is called to speak, so that their feedback can steer the department toward a brighter galaxy...."
+    ]
+  },
+  "sample": true,
+  "segments": [
+    {
+      "id": "docking",
+      "time": "1:00 PM",
+      "codename": "Docking Sequence",
+      "item": "Arrival and registration",
+      "lead": "Event committee",
+      "summary": "Guests arrive, register and find their seats by year level.",
+      "theme": "The entrance is dressed as a hangar bay. Student IDs are scanned like boarding passes, and every guest gets a crew badge.",
+      "photos": []
+    },
+    {
+      "id": "opening",
+      "time": "1:30 PM",
+      "codename": "Opening Transmission",
+      "item": "Opening prayer and national anthem",
+      "lead": "Hosts",
+      "summary": "The program opens with the prayer and the national anthem.",
+      "theme": "House lights dim and the opening crawl plays on the main screen before the hosts walk on.",
+      "photos": []
+    },
+    {
+      "id": "welcome",
+      "time": "1:45 PM",
+      "codename": "Message from the Bridge",
+      "item": "Welcome remarks",
+      "lead": "Department chair",
+      "summary": "The department chair welcomes the students and sets out why the gathering matters.",
+      "theme": "The podium is dressed as a command console, and the speaker enters under a single blue spotlight.",
+      "photos": []
+    },
+    {
+      "id": "update",
+      "time": "2:00 PM",
+      "codename": "State of the Fleet",
+      "item": "Departmental update",
+      "lead": "Faculty",
+      "summary": "Accomplishments, curriculum changes, laboratory and facility plans, and the calendar for the coming term.",
+      "theme": "Every slide is styled as a holo-briefing, with the department's numbers shown as a fleet status report.",
+      "photos": []
+    },
+    {
+      "id": "forum",
+      "time": "2:45 PM",
+      "codename": "The Council Convenes",
+      "item": "Academic feedback open forum",
+      "lead": "Student council and faculty panel",
+      "summary": "Students raise concerns and suggestions; the panel answers and notes action items.",
+      "theme": "Questions arrive as numbered transmissions, and the panel sits in a half-circle like a council chamber.",
+      "photos": []
+    },
+    {
+      "id": "simulation",
+      "time": "3:30 PM",
+      "codename": "Training Simulation",
+      "item": "Interactive games",
+      "lead": "Event committee",
+      "summary": "Year levels compete in quick rounds of trivia and logic games.",
+      "theme": "Each year level is a squadron with its own colour, and scores are shown on a mission board.",
+      "photos": []
+    },
+    {
+      "id": "medals",
+      "time": "4:00 PM",
+      "codename": "Medal Ceremony",
+      "item": "Recognition of achievers",
+      "lead": "Faculty",
+      "summary": "Students with academic and competition achievements are recognised on stage.",
+      "theme": "Awardees walk a lit aisle to the stage while the crew stands, as in the closing scene of an old space saga.",
+      "photos": []
+    },
+    {
+      "id": "closing",
+      "time": "4:30 PM",
+      "codename": "Jump to Lightspeed",
+      "item": "Closing remarks and group photo",
+      "lead": "Student council",
+      "summary": "Closing words, thanks to everyone involved, and the group photo.",
+      "theme": "A countdown on the screen ends in a hyperspace jump, timed with the group photo.",
+      "photos": []
+    }
+  ],
+  "closing": {
+    "heading": "End of transmission",
+    "text": "Thank you for flying with the Computer Engineering Department. May your code compile on the first try."
+  }
+}

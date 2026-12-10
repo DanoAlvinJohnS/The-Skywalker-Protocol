@@ -1,0 +1,6 @@
+# only the site is published; notes and drafts stay local
+CLAUDE.md
+plan.html
+index.v1.html
+design/
+.impeccable/
